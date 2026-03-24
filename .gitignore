@@ -1,0 +1,7 @@
+# Large model checkpoints
+checkpoints/
+pretrain_ckpt/
+
+# Large data files
+finetune_data/Arts/meta_data.json
+finetune_data/Office/meta_data.json
